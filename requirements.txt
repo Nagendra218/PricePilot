@@ -7,4 +7,4 @@ xgboost
 flask
 flask-cors
 joblib
-gunicorn
+
